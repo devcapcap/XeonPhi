@@ -17,7 +17,7 @@ I started from the work i saw at the two links address below
  * You can see differents images from my post on intel forum with a test on chuwi box pro but i have to made some change in futur because the card is not seeing from a Thunderbolt port.  
    
 # My setting on ubuntu  
- * In /etc/default/grub file : GRUB_CMDLINE_LINUX="hpbussize=0x33,realloc,hpmemsize=2M,hpmmioprefsize=64G,nocrs pcie_ports=native"  
+ * In /etc/default/grub file : GRUB_CMDLINE_LINUX="pci=hpbussize=0x33,realloc,hpmemsize=2M,hpmmioprefsize=64G,nocrs pcie_ports=native"  
    
  Result :   
  * I can hotplug the card  
